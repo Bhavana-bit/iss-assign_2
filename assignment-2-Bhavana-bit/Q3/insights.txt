@@ -1,0 +1,9 @@
+1. date with highest maximum temp along with station and temperature
+2. least Frequently Recorded station with maximum temperature
+3. Count How Many Times Each Station Had the Maximum Temperature
+4. Find date When the Maximum Temperature Was Above 47°C along with date and station
+5. date with the Lowest Minimum Temperature along with temperature and station
+
+
+
+
